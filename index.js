@@ -129,7 +129,7 @@ computerContainer.addEventListener('click', (event) => {
 });
 
 function triggerComputerTurn(){
-    alert(`The computer is thinking...`);
+    console.log(`The computer is thinking...`);
     
     let isValidMove = false;
     let targetX, targetY;

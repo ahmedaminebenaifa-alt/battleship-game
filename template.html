@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battleship Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-layout">
+
+        <h1 class="game-title">BATTLESHIP</h1>
+        <div id="setup-controls" class="setup-controls">
+            <h2>FLEET SHIPYARD</h2>
+            <button id="rotate-btn">Current Rotation: HORIZONTAL</button>
+      
+            <div id="shipyard" class="shipyard">
+                <div class="draggable-ship" draggable="true" data-length="5" id="carrier">Carrier (5)</div>
+                <div class="draggable-ship" draggable="true" data-length="4" id="battleship">Battleship (4)</div>
+                <div class="draggable-ship" draggable="true" data-length="3" id="cruiser">Cruiser (3)</div>
+                <div class="draggable-ship" draggable="true" data-length="3" id="submarine">Submarine (3)</div>
+                <div class="draggable-ship" draggable="true" data-length="2" id="destroyer">Destroyer (2)</div>
+            </div>
+        </div>
+        <div class="boards-wrapper">
+            
+            <div class="board-column">
+                <h2>YOUR AREA</h2>
+                <div id="human-board-container" class="board-grid"></div>
+            </div>
+
+            <div class="board-column">
+                <h2>ENEMY AREA</h2>
+                <div id="computer-board-container" class="board-grid"></div>
+            </div>
+
+        </div>
+
+        <button id="restart-btn">RESTART GAME</button>
+
+    </main>
+
+    <script type="module" src="index.js"></script>
+</body>
+</html>
